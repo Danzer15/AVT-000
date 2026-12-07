@@ -15,7 +15,16 @@ This project aims to streamline the network-based IT infrastructure audit proces
 # Features
 Development Still In Progress...
 
+## Testing Environment
+To test SVTF safely without scanning external public infrastructure, simply enter the IP address and domain below to verify whether the software works properly on your OS.
 
+### Dummy Target Specification
+| Parameter | Value | Description |
+| :--- | :--- | :--- |
+| **Dummy IP** | `192.168.122.100` |
+| **Dummy Domain** | `corv.co.id` | 
+
+If you run into any bugs, just drop a report in the Issues tab
 # License
 Copyright © 2026 Bhara Satriyanto. All rights reserved.
 
