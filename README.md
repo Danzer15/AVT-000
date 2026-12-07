@@ -20,7 +20,7 @@ To test SVTF safely without scanning external public infrastructure, simply ente
 
 ### Dummy Target Specification
 | Parameter | Value | 
-| :--- | :--- | :--- |
+| :--- | :--- |
 | **Dummy IP** | `192.168.122.100` |
 | **Dummy Domain** | `corv.co.id` | 
 
