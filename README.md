@@ -19,7 +19,7 @@ Development Still In Progress...
 To test SVTF safely without scanning external public infrastructure, simply enter the IP address and domain below to verify whether the software works properly on your OS.
 
 ### Dummy Target Specification
-| Parameter | Value | Description |
+| Parameter | Value | 
 | :--- | :--- | :--- |
 | **Dummy IP** | `192.168.122.100` |
 | **Dummy Domain** | `corv.co.id` | 
